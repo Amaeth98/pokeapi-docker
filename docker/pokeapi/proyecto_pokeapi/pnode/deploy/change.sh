@@ -1,0 +1,1 @@
+docker exec contenedor_node bash -c "cd /root/admin/node/proyecto_pokeapi/web_basica_adriana && npm run build && cp -r dist/* /var/www/html/"
