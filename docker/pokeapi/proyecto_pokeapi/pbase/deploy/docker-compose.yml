@@ -4,7 +4,7 @@ services:
       context: ${CONTEXTO}
       dockerfile: ./dockerfiles/base/ubbase 
     container_name: ${CONTAINER_NAME}
-    image: adri/ubbase
+    image: adri/ubbasepokeapi
     ports:
       - ${PORT_SSH}:80
     env_file:
