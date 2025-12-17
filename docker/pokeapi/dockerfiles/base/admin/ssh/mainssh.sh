@@ -15,5 +15,5 @@ configurar_ssh() {
 
   #exec /usr/sbin/sshd -D & # dejar el ssh en background PARA CUANDO LO IMPLEMENTOS EN UN SERVICIO
   #service ssh restart
-  exec /usr/sbin/sshd -D &
+  #exec /usr/sbin/sshd -D &
 }
