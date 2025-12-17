@@ -1,3 +1,4 @@
+#!/bin/bash
 set -e
 load_entrypoint_base() {
     echo "Ejecutando entrypoint base..." >> /root/logs/informe_seguridad.log
