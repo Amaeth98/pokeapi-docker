@@ -1,4 +1,4 @@
-FROM adri/ubbase
+FROM adri/ubbasepokeapi
 
 # Instalamos herramientas: 
 # nmap (escanear), xsltproc (reportes HTML), iproute2 (detectar red)
