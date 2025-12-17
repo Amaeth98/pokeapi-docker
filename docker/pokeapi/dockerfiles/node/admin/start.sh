@@ -7,7 +7,7 @@ load_entrypoint_nginx(){
 }
 
 workdir(){
-    cd /root/admin/node/proyecto_web_basica/web_basica_adriana
+    cd /root/admin/node/proyecto_pokeapi/web_basica_adriana
 }
 
 dependencias(){
